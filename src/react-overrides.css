@@ -1,0 +1,9 @@
+/* React migration compatibility overrides */
+.portal { min-height:100vh; }
+.main-content { min-height:100vh; }
+.page-heading { margin-bottom:25px; }
+.global-search-field { min-width:240px; }
+button { font-family:inherit; }
+.login-card form { display:block; }
+.login-card form>label { margin-top:24px; }
+.login-card form>label:first-child { margin-top:0; }
